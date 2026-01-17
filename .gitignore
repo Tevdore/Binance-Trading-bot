@@ -1,0 +1,54 @@
+# Environment variables and secrets
+# .env is now committed with example values only
+# .env.local
+# .env.*.local
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and data
+*.log
+*.csv
+*.json
+data/
+logs/
+backtest_results/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.bak
+*~
+*.backup
+*_copy.py
+Archive/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
